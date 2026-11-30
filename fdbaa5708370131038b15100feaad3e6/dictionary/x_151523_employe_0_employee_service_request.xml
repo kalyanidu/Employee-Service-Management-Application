@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="eb58d13a83f0171038b15100feaad3cc" label="Employee Service Request" max_length="40" name="x_151523_employe_0_employee_service_request" type="collection">
+        <element attributes="edge_encryption_enabled=true" label="Manager Approval" max_length="40" name="manager_approval" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Service Category" max_length="40" name="service_category" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="IT" sequence="0" value="IT"/>
+                <element inactive_on_update="false" label="Facilities" sequence="2" value="Facilities"/>
+                <element inactive_on_update="false" label="HR" sequence="1" value="HR"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" label="Request Number" max_length="40" name="request_number" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Employee Location" max_length="40" name="employee_location" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Request Description" max_length="42" name="request_description" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Justification" max_length="70" name="justification" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Resolution Notes" max_length="40" name="resolution_notes" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Service" max_length="40" name="service" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Software Installation" sequence="1" value="Software Installation"/>
+                <element inactive_on_update="false" label="Laptop Request" sequence="0" value="Laptop Request"/>
+                <element inactive_on_update="false" label="Desk Move" sequence="5" value="Desk Move"/>
+                <element inactive_on_update="false" label="Payroll Query" sequence="3" value="Payroll Query"/>
+                <element inactive_on_update="false" label="Maintenance Request" sequence="6" value="Maintenance Request"/>
+                <element inactive_on_update="false" label="Employment Letter" sequence="4" value="Employment Letter"/>
+                <element inactive_on_update="false" label="Application Access" sequence="2" value="Application Access"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" label="Requested For" max_length="40" name="requested_for" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Due Date" max_length="40" name="due_date" read_only="true" read_only_option="display_read_only" type="glide_date"/>
+    </element>
+</database>
