@@ -10,23 +10,37 @@
             <sys_mod_count>0</sys_mod_count>
             <sys_overrides/>
             <sys_ui_form display_value="x_151523_employe_0_employee_service_request" name="x_151523_employe_0_employee_service_request" sys_domain="global" view="Default view">76fa517e83f0171038b15100feaad393</sys_ui_form>
-            <sys_ui_section caption="NULL" display_value="" name="x_151523_employe_0_employee_service_request" sys_domain="global" view="Default view">1068d13a83f0171038b15100feaad37e</sys_ui_section>
+            <sys_ui_section caption="Request Details" display_value="Request Details" name="x_151523_employe_0_employee_service_request" sys_domain="global" view="Default view">1068d13a83f0171038b15100feaad37e</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-11-30 11:51:20</sys_updated_on>
         </sys_ui_form_section>
         <sys_ui_form_section action="INSERT_OR_UPDATE">
             <position>1</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-11-30 11:51:20</sys_created_on>
+            <sys_created_on>2026-12-01 11:50:19</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>8ffa917e83f0171038b15100feaad330</sys_id>
+            <sys_id>7154e24b83b8131038b15100feaad338</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_overrides/>
             <sys_ui_form display_value="x_151523_employe_0_employee_service_request" name="x_151523_employe_0_employee_service_request" sys_domain="global" view="Default view">76fa517e83f0171038b15100feaad393</sys_ui_form>
-            <sys_ui_section caption="New section 1" display_value="New section 1" name="x_151523_employe_0_employee_service_request" sys_domain="global" view="Default view">3efa517e83f0171038b15100feaad391</sys_ui_section>
+            <sys_ui_section caption="Resolution" display_value="Resolution" name="x_151523_employe_0_employee_service_request" sys_domain="global" view="Default view">f554e24b83b8131038b15100feaad31b</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-11-30 11:51:20</sys_updated_on>
+            <sys_updated_on>2026-12-01 11:50:19</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-01 11:50:19</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>3d54e24b83b8131038b15100feaad33e</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_151523_employe_0_employee_service_request" name="x_151523_employe_0_employee_service_request" sys_domain="global" view="Default view">76fa517e83f0171038b15100feaad393</sys_ui_form>
+            <sys_ui_section caption="New section 2" display_value="New section 2" name="x_151523_employe_0_employee_service_request" sys_domain="global" view="Default view">b954e24b83b8131038b15100feaad31e</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-01 11:50:19</sys_updated_on>
         </sys_ui_form_section>
         <sys_ui_form action="INSERT_OR_UPDATE">
             <name>x_151523_employe_0_employee_service_request</name>
