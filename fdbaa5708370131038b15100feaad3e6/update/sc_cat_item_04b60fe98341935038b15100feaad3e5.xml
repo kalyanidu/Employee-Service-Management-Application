@@ -22,6 +22,7 @@
         <icon>c5f71d968309975038b15100feaad37d</icon>
         <ignore_price>true</ignore_price>
         <image/>
+        <legacy>false</legacy>
         <location/>
         <make_item_non_conversational>false</make_item_non_conversational>
         <mandatory_attachment>false</mandatory_attachment>
@@ -68,21 +69,21 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-09 08:46:41</sys_created_on>
         <sys_id>04b60fe98341935038b15100feaad3e5</sys_id>
-        <sys_mod_count>11</sys_mod_count>
+        <sys_mod_count>12</sys_mod_count>
         <sys_name>Employee Service Request</sys_name>
         <sys_package display_value="Employee Service Management" source="x_151523_employe_0">fdbaa5708370131038b15100feaad3e6</sys_package>
         <sys_policy/>
         <sys_scope display_value="Employee Service Management">fdbaa5708370131038b15100feaad3e6</sys_scope>
         <sys_update_name>sc_cat_item_04b60fe98341935038b15100feaad3e5</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-11 08:36:52</sys_updated_on>
+        <sys_updated_on>2026-12-16 10:24:12</sys_updated_on>
         <taxonomy_topic/>
         <template/>
         <template_manager_roles/>
         <type>item</type>
         <use_sc_layout>true</use_sc_layout>
         <vendor/>
-        <version>11</version>
+        <version>12</version>
         <visible_bundle>true</visible_bundle>
         <visible_guide>true</visible_guide>
         <visible_standalone>true</visible_standalone>

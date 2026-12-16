@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_policy_action">
+    <sys_ui_policy_action action="DELETE">
+        <cleared>false</cleared>
+        <disabled>true</disabled>
+        <field>manager_approval</field>
+        <field_message/>
+        <field_message_type>none</field_message_type>
+        <mandatory>true</mandatory>
+        <sys_class_name>sys_ui_policy_action</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-16 10:54:19</sys_created_on>
+        <sys_id>b7476b738345131038b15100feaad376</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>manager_approval</sys_name>
+        <sys_package display_value="Employee Service Management" source="x_151523_employe_0">fdbaa5708370131038b15100feaad3e6</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Employee Service Management">fdbaa5708370131038b15100feaad3e6</sys_scope>
+        <sys_update_name>sys_ui_policy_action_b7476b738345131038b15100feaad376</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-16 10:54:19</sys_updated_on>
+        <table>x_151523_employe_0_employee_service_request</table>
+        <ui_policy display_value="Make manager approval field mandatory">c11763bf8305131038b15100feaad3ee</ui_policy>
+        <value/>
+        <value_action>ignore</value_action>
+        <visible>true</visible>
+    </sys_ui_policy_action>
+    <sys_translated_text action="DELETE" query="documentkey=b7476b738345131038b15100feaad376"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Employee Service Management">fdbaa5708370131038b15100feaad3e6</application>
+        <file_path/>
+        <instance_id>190179993b342218986d048aa4e45ad9</instance_id>
+        <instance_name>dev321355</instance_name>
+        <merge_base/>
+        <name>sys_ui_policy_action_b7476b738345131038b15100feaad376</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_policy_action"><sys_ui_policy_action action="INSERT_OR_UPDATE"><cleared>false</cleared><disabled>true</disabled><field>manager_approval</field><field_message/><field_message_type>none</field_message_type><mandatory>true</mandatory><sys_class_name>sys_ui_policy_action</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-16 10:54:19</sys_created_on><sys_id>b7476b738345131038b15100feaad376</sys_id><sys_mod_count>0</sys_mod_count><sys_name>manager_approval</sys_name><sys_package display_value="Employee Service Management" source="x_151523_employe_0">fdbaa5708370131038b15100feaad3e6</sys_package><sys_policy/><sys_scope display_value="Employee Service Management">fdbaa5708370131038b15100feaad3e6</sys_scope><sys_update_name>sys_ui_policy_action_b7476b738345131038b15100feaad376</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-16 10:54:19</sys_updated_on><table>x_151523_employe_0_employee_service_request</table><ui_policy display_value="Make manager approval field mandatory">c11763bf8305131038b15100feaad3ee</ui_policy><value/><value_action>ignore</value_action><visible>true</visible></sys_ui_policy_action><sys_translated_text action="delete_multiple" query="documentkey=b7476b738345131038b15100feaad376"/></record_update>]]></payload>
+        <payload_hash>-485887994</payload_hash>
+        <record_name>manager_approval</record_name>
+        <reverted_from/>
+        <source>ee75553283f0171038b15100feaad398</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-16 10:54:19</sys_created_on>
+        <sys_id>2f57af738345131038b15100feaad3f6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a27e7d21270000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-16 10:54:19</sys_updated_on>
+        <type>UI Policy Action</type>
+        <update_guid>e757af736d45131003316db895767ef5</update_guid>
+        <update_guid_history>e757af736d45131003316db895767ef5:-485887994</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-16 11:01:44</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_policy_action">sys_ui_policy_action</sys_db_object>
+        <sys_id>19c8dd5a759146939dbc01f0ac581651</sys_id>
+        <sys_metadata>b7476b738345131038b15100feaad376</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>manager_approval</sys_name>
+        <sys_package display_value="Employee Service Management" source="x_151523_employe_0">fdbaa5708370131038b15100feaad3e6</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Employee Service Management">fdbaa5708370131038b15100feaad3e6</sys_scope>
+        <sys_scope_delete display_value="">2efc954106e34a32a49c755999f76564</sys_scope_delete>
+        <sys_update_name>sys_ui_policy_action_b7476b738345131038b15100feaad376</sys_update_name>
+        <sys_update_version display_value="sys_ui_policy_action_b7476b738345131038b15100feaad376">2f57af738345131038b15100feaad3f6</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-16 11:01:44</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
