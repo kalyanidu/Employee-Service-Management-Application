@@ -1,0 +1,371 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>false</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>labelCacheCleanUpExecuted=true</attributes>
+        <authored_on_release_version>29000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <compiler_build/>
+        <copied_from/>
+        <copied_from_name/>
+        <description>Approval flow for manager</description>
+        <display_name_after_preview/>
+        <flow_priority>MEDIUM</flow_priority>
+        <generation_source/>
+        <internal_name>employee_service_request_approval_flow</internal_name>
+        <label_cache>[{"name":"Created_1.current.requested_for.manager","label":"Trigger - Record Created➛Employee Service Request Record➛Requested For➛Manager","reference":"sys_user","reference_display":"Manager","type":"reference","base_type":"reference","parent_table_name":"x_151523_employe_0_employees","column_name":"manager","choices":[{"label":null,"value":null,"order":0.0}],"usedInstances":{"ea22a2e2-5bd4-4722-9b0b-c7fbecdfcb6f":["approval_conditions"]},"attributes":null},{"name":"6b887c45-1c1d-4b5c-8f53-e95d4638401d.record","label":"1➛Employee Service Request Record","reference":"x_151523_employe_0_employee_service_request","reference_display":"Employee Service Request Record","type":"reference","base_type":"reference","parent_table_name":null,"column_name":null,"choices":null,"usedInstances":{},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Created_1.current","label":"Trigger - Record Created➛Employee Service Request Record","reference":"x_151523_employe_0_employee_service_request","reference_display":"Employee Service Request","type":"reference","base_type":"reference","parent_table_name":null,"column_name":null,"choices":[{"label":null,"value":null,"order":0.0}],"usedInstances":{"6b887c45-1c1d-4b5c-8f53-e95d4638401d":["record"],"63b0f1dc-8037-4753-a072-63e01882d5c3":["record"]},"attributes":{"":""}},{"name":"63b0f1dc-8037-4753-a072-63e01882d5c3.approval_state","label":"1➛Approval State","reference":null,"reference_display":"Approval State","type":"choice","base_type":"choice","parent_table_name":null,"column_name":null,"choices":[{"label":null,"value":null,"order":0.0}],"usedInstances":{},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}}]</label_cache>
+        <latest_snapshot/>
+        <master_snapshot/>
+        <master_snapshot_digest/>
+        <name>Employee Service Request Approval Flow</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id/>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>draft</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 07:39:09</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>6097f62d83cd535038b15100feaad361</sys_id>
+        <sys_mod_count>18</sys_mod_count>
+        <sys_name>Employee Service Request Approval Flow</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Employee Service Management" source="x_151523_employe_0">fdbaa5708370131038b15100feaad3e6</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Employee Service Management">fdbaa5708370131038b15100feaad3e6</sys_scope>
+        <sys_update_name>sys_hub_flow_6097f62d83cd535038b15100feaad361</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 08:43:58</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+        <version_record>0866c3e98341935038b15100feaad37d</version_record>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=6097f62d83cd535038b15100feaad361"/>
+    <sys_variable_value action="delete_multiple" query="document_key=6097f62d83cd535038b15100feaad361"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=6097f62d83cd535038b15100feaad361"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=6097f62d83cd535038b15100feaad361^sys_idNOT INac97fa2d83cd535038b15100feaad348"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>6097f62d83cd535038b15100feaad361</id>
+        <name>Employee Service Request Approval Flow</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 07:39:09</sys_created_on>
+        <sys_id>ac97fa2d83cd535038b15100feaad348</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 07:39:09</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=ac97fa2d83cd535038b15100feaad348"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=6097f62d83cd535038b15100feaad361^sys_idNOT IN90b7fe2d83cd535038b15100feaad314,94b7be2d83cd535038b15100feaad3e0"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Employee Service Request Approval Flow">6097f62d83cd535038b15100feaad361</model>
+        <model_id>6097f62d83cd535038b15100feaad361</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_6097f62d83cd535038b15100feaad361</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 07:39:42</sys_created_on>
+        <sys_id>90b7fe2d83cd535038b15100feaad314</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Employee Service Management">fdbaa5708370131038b15100feaad3e6</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 07:39:42</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=90b7fe2d83cd535038b15100feaad314"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Employee Service Request Approval Flow">6097f62d83cd535038b15100feaad361</model>
+        <model_id>6097f62d83cd535038b15100feaad361</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_6097f62d83cd535038b15100feaad361</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 07:39:41</sys_created_on>
+        <sys_id>94b7be2d83cd535038b15100feaad3e0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Employee Service Management">fdbaa5708370131038b15100feaad3e6</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 07:39:41</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=94b7be2d83cd535038b15100feaad3e0"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=6097f62d83cd535038b15100feaad361"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=6097f62d83cd535038b15100feaad361"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=6097f62d83cd535038b15100feaad361^sys_idNOT INbba7be2d83cd535038b15100feaad395"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Employee Service Request Approval Flow">6097f62d83cd535038b15100feaad361</flow>
+        <generation_source/>
+        <name>Created</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 07:39:39</sys_created_on>
+        <sys_id>bba7be2d83cd535038b15100feaad395</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 07:40:38</sys_updated_on>
+        <trigger_definition display_value="Created">798916a0c31322002841b63b12d3ae7c</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/91ZW2/iOBT+K1GediRGygVK6dsMMNpK3VZLmd2Hqhs5iQ3WGJtxnLRM1f++di4kJA6FAqO2Ty3Ht+98Puc7tnP3ZBLgQ2JemENGQywwo2bHxFRATgGZrpZQNgVFUyTbFoCGQDC+Mi8QIBHsmIizxRQulgQIuDYyHkJuXtiW1TETQGJ4u4ouQzmZnIKCxca0Zt5F2v4b/y1/hTiSs63+2TAGc0xCDql5cXffMZeAy1mEWuNpjfcK0x/ZEpudsVr47AyAEAIrcG3XcSzLOe/a/pnr207oAugjOUrHhQas0NCibFf14aqhSgR8FJCGMFyz1CSTQxDeUFIa5tK5zKcFeIzwL7ly11KTcYig9DCAWev6p5ezl5nRCAhwK3gciJjDghyGAxhl3IQQgZiIYdWWdbhZpv6mQwTwSTGakXhBrzNazPUExWZJSxxJEHCpXFXY5eIqSm7n7GFSgPyGaUpL7iRhASDrX0AIjv1YKDhP5gOgIvIE80AYehXOL0w1seKFhZCMyvWkHc9mkHuYLmMRmc8dM1pFQwKiqEQt6fJ+xmrRzId8tJc6nHmrxgUcL8WXQOCkCO3nTpkzPKZygLfe1mbmpESuKb/CkcR39yTJgD/jbO8+25KbgrzcI1RE0iSmBqNGEHPJmjBktBjFYkYKUkUYulyAWe6WnJjAQFRCDH2Pqr/+wlGE6aziTBuWtEMTDFlVEWVMHYbh/pii0tySpOZPTVyOoCy2jZAPkWP1la7Ylusj2+pbPYBC17ICp6IsTXituEUthDYUpjCeRF2Ooy1lmmwLnPru5A5Z1TTbKQuSzRQqiHnWSdxB0OwjQXOem0rr7iW164jOzKPNwN7mWk2hi5x7rUSDMAFyRFj4uL/i7ii2iLAHKeuHCy1iHM44i2lYVzi1hIHl340ep5FYHwQ/tqMoexh/5Nv86a3JbbkpRaADujqJ0LrI9gewCy2pr66UVr83GPgBcBDqn/WhY9eEtgSmRfuxBPaFiEl0IdcmttocSHSps4fMHgCwIbl7AzxcbPOY1kpt1vZeRfVhDqknwXOPKNlsaOuM4BAWbceVjsbSSSkWx5cPdD4Iena/H/Tl7U/KB+pCH9hdpwcG/TP3vFeTjwa4bcCFhquqoFxlpt9yG5RhkmJrEZbvWdMbuBm+rxSJoBCqjh58+EiHg2y9St1XG22k6sa4oTbJuCw7GrdQVvH0+eFUhxEm5o1jiETyVdo3kKhD7jWjnzXoTngdpfJ2tAtxLcje2qGpFlHJ5iac4I4Ku+e9AXL12ocGOu0r4bUD/ziHqB2jKGmNR91patecTrTS0Hr8eUVa1iKsei7acnA7Fin20UlxTkeKe/BhsUjj1ov5a8C+6+KZnpWOVkEZhR5D2hqAkZG//8LQ8FeGmEPJNpEXBrmyoWCcsEhlF4FGCZVmIz+Qnaw6qj2pkzJihmww+G+h5TQlshY3p35hgGEf9HpuyxVhUH9h0EF8wYOPUzD3jq5EF6xbq+Z+89bn1NbNSi5uBtOOFfGoXuvL4mFeawvjS14fXvK2vY9oULzHYjbNX89rxSvlyEvTfiM58++e2xSwVf/q3yAePbtn9xzXUzOxFfSs4j8otYUnct88rkpD+spQ08Vx3lMeJtKexmTd81C9DFAABg5s+ahuWRW9LNireSg0JFY1MR1mXGcNJW/bVDEjfhdRPH9P39EPzRGEidxRL2M6YjFPXZ6MhzeTkffvl+nwz/HEm4xvp5PL4XQ8emUO5ax9w5CoAMmD0qPxwk8TX5dj9/8DH9fawogiAAA=</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=6097f62d83cd535038b15100feaad361^sys_idNOT IN527c3ae58301935038b15100feaad398,730cb2a58301935038b15100feaad3c6"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Ask For Approval">f8f2e9920b10030085c083eb37673abd</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Employee Service Request Approval Flow">6097f62d83cd535038b15100feaad361</flow>
+        <generation_source/>
+        <order>2</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 08:00:35</sys_created_on>
+        <sys_id>527c3ae58301935038b15100feaad398</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="Employee Service Management">fdbaa5708370131038b15100feaad3e6</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 08:22:18</sys_updated_on>
+        <ui_id>ea22a2e2-5bd4-4722-9b0b-c7fbecdfcb6f</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+2YXU/jOBSG/0rl67brNE1IuUN0kWa1OyMBMzcURY59Al65SSdOGLpV//uexM4HbafbDh1pWHGD8PE55vXx+8gxdysiBTknMPZdD3+cxS51Rg4NwA8CPqGMB77vjV3SJwmbA2ayxSJLn5gKM2A6TXACB0U5g78KqReKLb+0Ef4olcggIed3932yYBmukkNGzlcbU4fKUCwChakXVkfvutbxXYH5clFO6DyTyYMd/2mXuamDaSZKWaM+geccEgGoJ2ZKQ5/MWSJYnmbLJoJLi0+JagOPMsnNhufsWct/8O85Pi0TY8AtctuNZhjaTplwPGU5QyUFz4usaVwqOWjTHAExK1R+2Y2ZhE+LXOImq5KcRaquTlUxTz6ajpBmgc7BFBpFwKLcaSnd7iO+eUy/Xdcqr2RSNcVOqpQz1YxYjq2LirzUsyKFvN3VVVAwx/XDOZ4KRsLyaGS1JkqcDx8UDoaxSr+hFi0fkiHj5X6G2G82vML4tAp/YZksN/cXLoPFffvnuodayM+J/FrAh9JH/ijyJzQQAxHTaDAOXG/AONAB+I4HnvC557hk3Sd6qS8V07ptFJ5Q+LUot2naZhsUmh6XJTyTi/wCZT5hCZ4Z1LGyDZvmw9C+Alxxve5bBqkTj2AyGdHIodSlNPA4DVyI3DP/zGUi2GHxWIISHQTRqewBsrBO2EZyR8ZxiB6gcgvRKyvze/ItoNUwrJJeQlrV9z6aiZODGlD6lkg1DvphUH8OkcezZFqwBVSluUGC7zUbdK6lv9MiS3YQcYJL6QARteP/MCo2Db8p7kf87r77/f/v97Ngn9U4bS2VAUdjdIy+WvlREJzxsTdwuCMG48jjgyD23AFMPIHfVcGYOmJo6tbrE3BxgNiai+ta7aZ6S4JIeVGdkhQbKEztTO/DtGWB7mfBOOYQFNzROwi/JAjc2+eteNJaSRTYJJZDF4UZMdpn5HxGkjSBGenPSJkVlt6qwpiBCpuJKrZam3GRMVvudIZtrWBLXWVq/giiUCb6IhJW1rfxU9B2QEdq2qYF9KamJdtNqh9DtU7TFbl1B93YhGql325l9y7yTnYXjd/STfT6N1L72Y0cIM4/7YV0irfNSyLHe/0HHbM1n/c8TYQsxeoOnOZRAPoiWX6+W60u0SU5iNAZ8iLDhuZ4Q+ErTpexOM2G9r2yXt9vM/SapY6D74DNN1cdMqP/qxkWwva1aIu6ALb/4LCTFr7xqS6/N/Yd+Fr63gpoEd/7WcVbb5lutmg9h47neCM3hPlCpUsIaf0bhBqyJzyM0CKxDdPvNrN3YzJ7103mcawcoL9m5dZuYGM/lo5quOt5VJVtPI+cI68kg8lOKt6Z+GWYuP8X/+D7C6AWAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=527c3ae58301935038b15100feaad398"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Employee Service Request Approval Flow">6097f62d83cd535038b15100feaad361</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 07:58:46</sys_created_on>
+        <sys_id>730cb2a58301935038b15100feaad3c6</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="Employee Service Management">fdbaa5708370131038b15100feaad3e6</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 07:59:27</sys_updated_on>
+        <ui_id>6b887c45-1c1d-4b5c-8f53-e95d4638401d</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1TXU/bMBT9K5Wf2yhuki70baJDmsRAoqgvCEWOfQOWnA9sp5BV/e+7SZy0MIaYxMOQ1qf6ftjnnJxzsyNSkCUJQfj0hC54QINg7vvzOKTpIkjpXAQMgJIpKVgOOKmBl1rgectU3RZ2u0Uax194GM0op2IWphGfxVkUzOAkEuEiiEOfCq/f2+9xU0hTKdZs3AVY4fdSCQ0FWd7cTknFNL5lQZPl7kXrvWAVS0Hh6NWA9iV621TtWZS8zqGwiRyK525z5TqT7yvs4FILh/pTAk8WCgEIJGPKwJTkrBDMlrohS6trLGhg4rJQzThxLwvbE83Zk5E/8eXQb+cyQGbciTAeEydQX85WzLI13sxtrUe9SsnB9JoIyFit7OlxrR+4rKwsi37FslQN26Wq8+KiV4SMFxx9j9ogCKhani3ynla2vi8frwaQZ7LoJHEUVcmZGk/MWi3T2rZwdgQUdBrnrKpkcZdUutzKbhmh5N6dwoOXqfIR3zTyrvAYb3F7qCrzzrC+6sobpmVL4gdeg8v7KTGNOVXMmAMV1DB5qFskPTFHIelU6CRIOie0y1zLyn7Fp7bggO+nLg7+/E2HwcFQXQrMURw+wN/veH3w95kEJcwrcJy/LeQIxULSw3tu8WvXnGxcc3T5h9mcLvzu99/s/67Z0+gtu/GTg7uO7jwY/imhEY3mQdK6qWwg8Yd/kBjQW/w0iYYHtKX9PRvf3ORk3U9OrsbJv8vMO0gMmbnuzPE6qSE2L2vnx7uTi77h4hJ9WFriz5QTR+PTB+VP8bj9BZqSenIcCQAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=730cb2a58301935038b15100feaad3c6"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=6097f62d83cd535038b15100feaad361"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=6097f62d83cd535038b15100feaad361"/>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=6097f62d83cd535038b15100feaad361"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=6097f62d83cd535038b15100feaad361"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_variable_6097f62d83cd535038b15100feaad361"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_6097f62d83cd535038b15100feaad361</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 07:39:42</sys_created_on>
+        <sys_id>20b7fe2d83cd535038b15100feaad31b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Table Name</sys_name>
+        <sys_package display_value="Employee Service Management" source="x_151523_employe_0">fdbaa5708370131038b15100feaad3e6</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Employee Service Management">fdbaa5708370131038b15100feaad3e6</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_flow_input_6097f62d83cd535038b15100feaad361_table_name_en</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 07:39:42</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_6097f62d83cd535038b15100feaad361</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 07:39:41</sys_created_on>
+        <sys_id>dcb7fe2d83cd535038b15100feaad30e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Record</sys_name>
+        <sys_package display_value="Employee Service Management" source="x_151523_employe_0">fdbaa5708370131038b15100feaad3e6</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Employee Service Management">fdbaa5708370131038b15100feaad3e6</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_flow_input_6097f62d83cd535038b15100feaad361_current_en</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 07:39:41</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_6097f62d83cd535038b15100feaad361"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_6097f62d83cd535038b15100feaad361"/>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=6097f62d83cd535038b15100feaad361"/>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=6097f62d83cd535038b15100feaad361"/>
+</record_update>

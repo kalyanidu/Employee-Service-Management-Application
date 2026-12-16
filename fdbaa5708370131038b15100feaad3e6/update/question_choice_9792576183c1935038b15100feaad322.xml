@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="question_choice">
+    <question_choice action="INSERT_OR_UPDATE">
+        <inactive>false</inactive>
+        <order>100</order>
+        <published_ref/>
+        <question display_value="Service Category">b072136183c1935038b15100feaad3ed</question>
+        <sys_class_name>question_choice</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 09:37:29</sys_created_on>
+        <sys_id>9792576183c1935038b15100feaad322</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>IT</sys_name>
+        <sys_package display_value="Employee Service Management" source="x_151523_employe_0">fdbaa5708370131038b15100feaad3e6</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Employee Service Management">fdbaa5708370131038b15100feaad3e6</sys_scope>
+        <sys_update_name>question_choice_9792576183c1935038b15100feaad322</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 09:37:51</sys_updated_on>
+        <text>IT</text>
+        <value>IT</value>
+    </question_choice>
+    <fx_price action="delete_multiple" query="id=9792576183c1935038b15100feaad322"/>
+</record_update>
