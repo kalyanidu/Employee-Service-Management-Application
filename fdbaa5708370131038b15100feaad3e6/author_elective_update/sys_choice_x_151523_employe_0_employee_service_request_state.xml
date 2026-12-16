@@ -6,6 +6,7 @@
             <sys_class_name>sys_choice_set</sys_class_name>
             <sys_created_by>admin</sys_created_by>
             <sys_created_on>2026-12-01 11:04:09</sys_created_on>
+            <sys_id>2dc9d2878378131038b15100feaad3f3</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_name>state</sys_name>
             <sys_package display_value="Employee Service Management" source="x_151523_employe_0">fdbaa5708370131038b15100feaad3e6</sys_package>
@@ -29,6 +30,7 @@
             <sys_created_on>2026-12-01 11:04:09</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
+            <sys_id>25c9d2878378131038b15100feaad3f3</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-01 11:04:09</sys_updated_on>
@@ -48,6 +50,7 @@
             <sys_created_on>2026-12-01 11:04:10</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
+            <sys_id>21c9d2878378131038b15100feaad3f6</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-01 11:04:10</sys_updated_on>
@@ -67,6 +70,7 @@
             <sys_created_on>2026-12-01 11:04:10</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
+            <sys_id>a5c9d2878378131038b15100feaad3f7</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-01 11:04:10</sys_updated_on>
@@ -86,6 +90,7 @@
             <sys_created_on>2026-12-01 11:04:10</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
+            <sys_id>2dc9d2878378131038b15100feaad3f8</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-01 11:04:10</sys_updated_on>
@@ -105,6 +110,7 @@
             <sys_created_on>2026-12-01 11:04:10</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
+            <sys_id>a1c9d2878378131038b15100feaad3fa</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-01 11:04:10</sys_updated_on>
@@ -124,6 +130,7 @@
             <sys_created_on>2026-12-01 11:04:10</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
+            <sys_id>29c9d2878378131038b15100feaad3fb</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-01 11:04:10</sys_updated_on>

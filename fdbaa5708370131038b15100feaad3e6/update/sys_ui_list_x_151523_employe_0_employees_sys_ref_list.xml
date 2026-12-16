@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_list parent="" relationship="" sys_domain="global" table="x_151523_employe_0_employees" version="2" view="sys_ref_list">
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>sys_id</element>
+            <list_id display_value="x_151523_employe_0_employees" element="NULL" name="x_151523_employe_0_employees" parent="NULL" relationship="NULL" sys_domain="global" view="544ce341f033031001ffe61a9d6c4819">ac14060383f4131038b15100feaad30c</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>0</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-01 09:29:20</sys_created_on>
+            <sys_id>2014060383f4131038b15100feaad37e</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-01 09:29:20</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element/>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <name>x_151523_employe_0_employees</name>
+            <parent/>
+            <position/>
+            <relationship/>
+            <sum>false</sum>
+            <sys_class_name>sys_ui_list</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-01 09:29:20</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>ac14060383f4131038b15100feaad30c</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_151523_employe_0_employees</sys_name>
+            <sys_package display_value="Employee Service Management" source="x_151523_employe_0">fdbaa5708370131038b15100feaad3e6</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Employee Service Management">fdbaa5708370131038b15100feaad3e6</sys_scope>
+            <sys_update_name>sys_ui_list_x_151523_employe_0_employees_sys_ref_list</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-01 09:29:20</sys_updated_on>
+            <sys_user/>
+            <view display_value="Reference List" name="sys_ref_list">544ce341f033031001ffe61a9d6c4819</view>
+            <view_name/>
+        </sys_ui_list>
+    </sys_ui_list>
+</record_update>

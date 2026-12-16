@@ -48,6 +48,7 @@
         <sys_class_name>sys_dictionary</sys_class_name>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-11-30 11:39:56</sys_created_on>
+        <sys_id>bf58153a83f0171038b15100feaad31f</sys_id>
         <sys_name>Service</sys_name>
         <sys_package display_value="Employee Service Management" source="x_151523_employe_0">fdbaa5708370131038b15100feaad3e6</sys_package>
         <sys_policy/>

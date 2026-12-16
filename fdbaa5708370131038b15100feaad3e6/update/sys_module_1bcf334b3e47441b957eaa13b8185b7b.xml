@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_module">
+    <sys_module action="INSERT_OR_UPDATE">
+        <content><![CDATA[{
+  "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "metadata": {
+    "tools": {
+      "components": [
+        {
+          "type": "library",
+          "name": "sdk-build-plugins",
+          "group": "@servicenow",
+          "version": "4.14.3",
+          "author": "ServiceNow"
+        }
+      ]
+    },
+    "component": {
+      "type": "application",
+      "name": "x-151523-employee-service-management",
+      "version": "1.0.0",
+      "bom-ref": "pkg:servicenow/x-151523-employee-service-management@1.0.0?sys_scope_id=fdbaa5708370131038b15100feaad3e6",
+      "description": "ServiceNow application that gives employees one place to request IT, HR, and Facilities services, while support teams process, approve, assign, track, and fulfill those requests.",
+      "licenses": [
+        {
+          "license": {
+            "name": "UNLICENSED"
+          }
+        }
+      ],
+      "purl": "pkg:servicenow/x-151523-employee-service-management@1.0.0?sys_scope_id=fdbaa5708370131038b15100feaad3e6"
+    }
+  },
+  "components": [],
+  "dependencies": [
+    {
+      "ref": "pkg:servicenow/x-151523-employee-service-management@1.0.0?sys_scope_id=fdbaa5708370131038b15100feaad3e6"
+    }
+  ]
+}]]></content>
+        <external_source>false</external_source>
+        <path>x_151523_employe_0/x-151523-employee-service-management/1.0.0/bom.json</path>
+        <sys_class_name>sys_module</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-01 07:47:57</sys_created_on>
+        <sys_id>1bcf334b3e47441b957eaa13b8185b7b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_151523_employe_0/x-151523-employee-service-management/1.0.0/bom.json</sys_name>
+        <sys_package display_value="Employee Service Management" source="x_151523_employe_0">fdbaa5708370131038b15100feaad3e6</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Employee Service Management">fdbaa5708370131038b15100feaad3e6</sys_scope>
+        <sys_update_name>sys_module_1bcf334b3e47441b957eaa13b8185b7b</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-01 07:47:57</sys_updated_on>
+    </sys_module>
+</record_update>

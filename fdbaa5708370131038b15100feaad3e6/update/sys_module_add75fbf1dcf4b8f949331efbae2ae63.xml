@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_module">
+    <sys_module action="INSERT_OR_UPDATE">
+        <content><![CDATA[{
+  "name": "x-151523-employee-service-management",
+  "version": "1.0.0",
+  "description": "ServiceNow application that gives employees one place to request IT, HR, and Facilities services, while support teams process, approve, assign, track, and fulfill those requests.",
+  "license": "UNLICENSED",
+  "imports": {
+    "#now:*": "./@types/servicenow/fluent/*/index.js"
+  },
+  "scripts": {
+    "build": "now-sdk build",
+    "deploy": "now-sdk install",
+    "transform": "now-sdk transform",
+    "types": "now-sdk dependencies"
+  },
+  "devDependencies": {
+    "@servicenow/sdk": "4.14.3",
+    "@servicenow/glide": "27.0.5"
+  }
+}]]></content>
+        <external_source>false</external_source>
+        <path>x_151523_employe_0/x-151523-employee-service-management/1.0.0/package.json</path>
+        <sys_class_name>sys_module</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-01 07:47:57</sys_created_on>
+        <sys_id>add75fbf1dcf4b8f949331efbae2ae63</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_151523_employe_0/x-151523-employee-service-management/1.0.0/package.json</sys_name>
+        <sys_package display_value="Employee Service Management" source="x_151523_employe_0">fdbaa5708370131038b15100feaad3e6</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Employee Service Management">fdbaa5708370131038b15100feaad3e6</sys_scope>
+        <sys_update_name>sys_module_add75fbf1dcf4b8f949331efbae2ae63</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-01 07:47:57</sys_updated_on>
+    </sys_module>
+</record_update>

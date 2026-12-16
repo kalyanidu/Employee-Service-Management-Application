@@ -6,6 +6,7 @@
             <sys_class_name>sys_choice_set</sys_class_name>
             <sys_created_by>admin</sys_created_by>
             <sys_created_on>2026-11-30 11:44:38</sys_created_on>
+            <sys_id>3879d5ba83f0171038b15100feaad32e</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_name>service_category</sys_name>
             <sys_package display_value="Employee Service Management" source="x_151523_employe_0">fdbaa5708370131038b15100feaad3e6</sys_package>
@@ -29,6 +30,7 @@
             <sys_created_on>2026-11-30 11:44:38</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
+            <sys_id>3079d5ba83f0171038b15100feaad32e</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-11-30 11:44:38</sys_updated_on>
@@ -48,6 +50,7 @@
             <sys_created_on>2026-11-30 11:44:38</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
+            <sys_id>b079d5ba83f0171038b15100feaad331</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-11-30 11:44:38</sys_updated_on>
@@ -67,6 +70,7 @@
             <sys_created_on>2026-11-30 11:44:38</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
+            <sys_id>3879d5ba83f0171038b15100feaad332</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-11-30 11:44:38</sys_updated_on>
