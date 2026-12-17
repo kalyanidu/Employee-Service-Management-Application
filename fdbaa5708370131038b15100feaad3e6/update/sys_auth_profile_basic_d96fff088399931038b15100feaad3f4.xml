@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_auth_profile_basic">
+    <sys_auth_profile_basic action="INSERT_OR_UPDATE">
+        <name>mcp Integration</name>
+        <password>﷞﷟﷒708fb3088399931038b15100feaad385﷬﷔1﷬﷭5psKC3jKrpIu_0xirRhrgw==phrIQqdnACBCrHUxtR89EqSsw4E8SKO9V-GR_HRGIkk343X1lltPtfG_ZgtkMLDONoAnIx4EvxHxUeeoJi6-I1nXFA9e8HNPz76xn9trj00qjJwjYZUuegvGMyUU3OIOemXzcJopXQnf7LwkQZA-UQ0ubQA=﷮﷯</password>
+        <sys_class_name>sys_auth_profile_basic</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-17 07:18:17</sys_created_on>
+        <sys_id>d96fff088399931038b15100feaad3f4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>mcp Integration</sys_name>
+        <sys_package display_value="Employee Service Management" source="x_151523_employe_0">fdbaa5708370131038b15100feaad3e6</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Employee Service Management">fdbaa5708370131038b15100feaad3e6</sys_scope>
+        <sys_update_name>sys_auth_profile_basic_d96fff088399931038b15100feaad3f4</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-17 07:18:17</sys_updated_on>
+        <username>mcp.integration</username>
+    </sys_auth_profile_basic>
+</record_update>
